@@ -1,5 +1,11 @@
 # Swift MCP Examples
 
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.** The packages it demonstrates are archived too.
+> Use the official [Swift MCP SDK](https://github.com/modelcontextprotocol/swift-sdk) for MCP clients and
+> servers in Swift. [Swift-MCP-Extensions](https://github.com/ThorFuchs/Swift-MCP-Extensions) and
+> [Swift-MCPFS](https://github.com/ThorFuchs/Swift-MCPFS) build on it.
+
 **Research Explorer — real MCP, visible from the reading experience to the wire.**
 
 A native macOS research app and a runnable, inspectable example of
